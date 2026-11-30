@@ -2,20 +2,20 @@
   "app_id": "com.luca.orbita",
   "assets": {
     "android-all": {
-      "filename": "com.luca.orbita-1.0.0-b35-android-all.apk",
-      "sha256": "71b27cd353c19be0792fefe207abbd15c07b72ef915ffa00fef663aa9b2e9b03",
+      "filename": "com.luca.orbita-1.0.0-b36-android-all.apk",
+      "sha256": "48359e8a4505bf284bbd1eada36c90449b1870b4645e1959063f203ebd4ae37e",
       "signature": null,
-      "size": 99800100
+      "size": 99832972
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "Strade a corsie in guida e traffico sul percorso\n\nIn guida strade larghe con sensi di marcia e corsie, freccia più piccola.\nIl traffico si vede come striscia sul percorso. La scritta sulle mappe\ncompare solo all'apertura.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b35",
-  "pub_date": "2026-11-30T17:38:51Z",
+  "notes": "Parcheggi vicino all'arrivo\n\nSegni P entro 400 m dalla destinazione, nell'anteprima e in guida sotto i\n500 m, con «Vai qui». Una P con la stella mostra dove hai già parcheggiato.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b36",
+  "pub_date": "2026-11-30T17:56:29Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "orbita-v1.0.0-b35",
-  "version": "1.0.0+35",
-  "version_code": 35
+  "tag": "orbita-v1.0.0-b36",
+  "version": "1.0.0+36",
+  "version_code": 36
 }
