@@ -2,20 +2,20 @@
   "app_id": "com.luca.orbita",
   "assets": {
     "android-all": {
-      "filename": "com.luca.orbita-1.0.0-b38-android-all.apk",
-      "sha256": "903040c802914863fbb8bbf2dc7a10b4c5c489991633b47adba758a30bfef90b",
+      "filename": "com.luca.orbita-1.0.0-b39-android-all.apk",
+      "sha256": "3cf453884e93e5183ed4e854d0e66733adbe3d638d2a145627e11f32d609acff",
       "signature": null,
-      "size": 100062400
+      "size": 100416338
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "Amici al posto del gruppo a codice\n\nAggiungi un amico col suo codice personale; vi vedete sulla mappa finché\nl'app è aperta, oppure attivi «Invisibile». Tocca un amico per raggiungerlo\no aggiungerlo come tappa. Il gruppo a codice non c'è più.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b38",
-  "pub_date": "2026-11-30T18:38:47Z",
+  "notes": "Viaggi con gli amici\n\nDall'anteprima di un percorso inviti gli amici, che accettano o rifiutano;\nchi crea il viaggio vede le risposte. Le notifiche ad app chiusa non sono\nancora attive.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b39",
+  "pub_date": "2026-11-30T19:56:16Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "orbita-v1.0.0-b38",
-  "version": "1.0.0+38",
-  "version_code": 38
+  "tag": "orbita-v1.0.0-b39",
+  "version": "1.0.0+39",
+  "version_code": 39
 }
