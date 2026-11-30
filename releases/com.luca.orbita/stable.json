@@ -2,20 +2,20 @@
   "app_id": "com.luca.orbita",
   "assets": {
     "android-all": {
-      "filename": "com.luca.orbita-1.0.0-b31-android-all.apk",
-      "sha256": "025c0c00e35705b42c6084be8365049fd42d8d607ecca7d845b649fe6d7fa62d",
+      "filename": "com.luca.orbita-1.0.0-b34-android-all.apk",
+      "sha256": "cb8e62797644f2ecd873ac2a600841f96f5c17c763ca9e607c876b652bf039d7",
       "signature": null,
-      "size": 69959267
+      "size": 99685348
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "Merge pull request #29 from Luca2000123/feat/ztl-alternative-popup\n\nfeat(routing): proposta di percorso alternativo senza ZTL mentre si guida",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b31",
-  "pub_date": "2026-11-22T19:00:49Z",
+  "notes": "Navigazione con indicazioni di svolta e mappa 3D\n\nSvolte con il nome della via, velocità e limite, ricalcolo fuori percorso,\nnuova schermata principale e scelta dello stile della mappa. Corretto il\ncalcolo del percorso, che nelle versioni installate non funzionava.\n\nCI: la pubblicazione sull'hub ricava i dati dalla release privata, senza\nartifact.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b34",
+  "pub_date": "2026-11-30T14:26:04Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "orbita-v1.0.0-b31",
-  "version": "1.0.0+31",
-  "version_code": 31
+  "tag": "orbita-v1.0.0-b34",
+  "version": "1.0.0+34",
+  "version_code": 34
 }
