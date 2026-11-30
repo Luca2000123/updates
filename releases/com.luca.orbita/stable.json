@@ -2,20 +2,20 @@
   "app_id": "com.luca.orbita",
   "assets": {
     "android-all": {
-      "filename": "com.luca.orbita-1.0.0-b36-android-all.apk",
-      "sha256": "48359e8a4505bf284bbd1eada36c90449b1870b4645e1959063f203ebd4ae37e",
+      "filename": "com.luca.orbita-1.0.0-b37-android-all.apk",
+      "sha256": "8a9b41b9fdc031b4887f0fc477f91d0fab8cf4982c8f91964625de4d2e242406",
       "signature": null,
-      "size": 99832972
+      "size": 99832976
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "Parcheggi vicino all'arrivo\n\nSegni P entro 400 m dalla destinazione, nell'anteprima e in guida sotto i\n500 m, con «Vai qui». Una P con la stella mostra dove hai già parcheggiato.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b36",
-  "pub_date": "2026-11-30T17:56:29Z",
+  "notes": "Niente più crash senza i servizi di posizione di Google\n\nSu alcuni telefoni l'app si chiudeva all'avvio. Ora il controllo della\nposizione passa da Android e, se Google non risponde, si usa il suo GPS.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b37",
+  "pub_date": "2026-11-30T18:20:00Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "orbita-v1.0.0-b36",
-  "version": "1.0.0+36",
-  "version_code": 36
+  "tag": "orbita-v1.0.0-b37",
+  "version": "1.0.0+37",
+  "version_code": 37
 }
