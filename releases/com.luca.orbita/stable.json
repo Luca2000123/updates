@@ -2,20 +2,20 @@
   "app_id": "com.luca.orbita",
   "assets": {
     "android-all": {
-      "filename": "com.luca.orbita-1.0.0-b39-android-all.apk",
-      "sha256": "3cf453884e93e5183ed4e854d0e66733adbe3d638d2a145627e11f32d609acff",
+      "filename": "com.luca.orbita-1.0.0-b40-android-all.apk",
+      "sha256": "ddaf67d323947d5cec76a3979dc2dddbd166da433a593240a8271b1f1ea867b1",
       "signature": null,
-      "size": 100416338
+      "size": 100432934
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "Viaggi con gli amici\n\nDall'anteprima di un percorso inviti gli amici, che accettano o rifiutano;\nchi crea il viaggio vede le risposte. Le notifiche ad app chiusa non sono\nancora attive.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b39",
-  "pub_date": "2026-11-30T19:56:16Z",
+  "notes": "ZTL a colori, anteprima più pulita e controlli mobili al posto giusto\n\nZone ambientali in verde (segnalate, non più evitate), ZTL in rosso, aree\npedonali in rosso scuro. Parcheggi e «Invita amici» su una sola riga.\nCorrette le postazioni mobili che finivano in un'altra regione.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b40",
+  "pub_date": "2026-11-30T21:40:59Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "orbita-v1.0.0-b39",
-  "version": "1.0.0+39",
-  "version_code": 39
+  "tag": "orbita-v1.0.0-b40",
+  "version": "1.0.0+40",
+  "version_code": 40
 }
