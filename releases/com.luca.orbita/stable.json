@@ -2,20 +2,20 @@
   "app_id": "com.luca.orbita",
   "assets": {
     "android-all": {
-      "filename": "com.luca.orbita-1.0.0-b37-android-all.apk",
-      "sha256": "8a9b41b9fdc031b4887f0fc477f91d0fab8cf4982c8f91964625de4d2e242406",
+      "filename": "com.luca.orbita-1.0.0-b38-android-all.apk",
+      "sha256": "903040c802914863fbb8bbf2dc7a10b4c5c489991633b47adba758a30bfef90b",
       "signature": null,
-      "size": 99832976
+      "size": 100062400
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "Niente più crash senza i servizi di posizione di Google\n\nSu alcuni telefoni l'app si chiudeva all'avvio. Ora il controllo della\nposizione passa da Android e, se Google non risponde, si usa il suo GPS.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b37",
-  "pub_date": "2026-11-30T18:20:00Z",
+  "notes": "Amici al posto del gruppo a codice\n\nAggiungi un amico col suo codice personale; vi vedete sulla mappa finché\nl'app è aperta, oppure attivi «Invisibile». Tocca un amico per raggiungerlo\no aggiungerlo come tappa. Il gruppo a codice non c'è più.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b38",
+  "pub_date": "2026-11-30T18:38:47Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "orbita-v1.0.0-b37",
-  "version": "1.0.0+37",
-  "version_code": 37
+  "tag": "orbita-v1.0.0-b38",
+  "version": "1.0.0+38",
+  "version_code": 38
 }
