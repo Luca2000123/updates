@@ -1,0 +1,11 @@
+id = "com.lucam.log-recorder"
+title = "Log Recorder"
+description = "Log OBD dalla centralina motore, con prova cavalli."
+icon = "https://luca2000123.github.io/updates/icons/com.lucam.log-recorder.png"
+source_repo = "Luca2000123/log-recorder"
+release_repo = "Luca2000123/updates"
+tag_prefix = "logrecorder"
+
+[targets.android-all]
+ext = "apk"
+install = "apk"
