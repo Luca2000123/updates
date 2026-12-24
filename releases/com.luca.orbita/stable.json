@@ -2,20 +2,20 @@
   "app_id": "com.luca.orbita",
   "assets": {
     "android-all": {
-      "filename": "com.luca.orbita-1.0.0-b40-android-all.apk",
-      "sha256": "ddaf67d323947d5cec76a3979dc2dddbd166da433a593240a8271b1f1ea867b1",
+      "filename": "com.luca.orbita-1.0.0-b42-android-all.apk",
+      "sha256": "a28ea97f8d2e8527f427fce232d6120552113f68980e31f7939cf441cf0c93be",
       "signature": null,
-      "size": 100432934
+      "size": 102105406
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "ZTL a colori, anteprima più pulita e controlli mobili al posto giusto\n\nZone ambientali in verde (segnalate, non più evitate), ZTL in rosso, aree\npedonali in rosso scuro. Parcheggi e «Invita amici» su una sola riga.\nCorrette le postazioni mobili che finivano in un'altra regione.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b40",
-  "pub_date": "2026-11-30T21:40:59Z",
+  "notes": "Posizione dal vivo, guida che riprende e avvisi col bordo luminoso\n\n- posizione ogni secondo, schermo acceso in guida e app attiva in background\n- se i servizi Google non danno la posizione si usa il GPS del telefono\n- percorso e guida ripresi riaprendo l'app\n- la strada si sposta tenendo premuto 2 secondi e va su quella visibile\n- i punti spostati si salvano come tappe del percorso\n- avvisi per autovelox, tutor e ZTL con bordo, suono e vibrazione\n- pagina impostazioni e registro da condividere (massimo 30 MB)\n\nNuova pubblicazione: la build 1.0.0+41 si era interrotta. Qui cambia solo AGENTS.md.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LvouZgiTW3GoKBxz9Ho4Qz",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b42",
+  "pub_date": "2026-12-24T21:29:04Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "orbita-v1.0.0-b40",
-  "version": "1.0.0+40",
-  "version_code": 40
+  "tag": "orbita-v1.0.0-b42",
+  "version": "1.0.0+42",
+  "version_code": 42
 }
