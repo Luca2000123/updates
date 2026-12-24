@@ -2,20 +2,20 @@
   "app_id": "com.luca.orbita",
   "assets": {
     "android-all": {
-      "filename": "com.luca.orbita-1.0.0-b42-android-all.apk",
-      "sha256": "a28ea97f8d2e8527f427fce232d6120552113f68980e31f7939cf441cf0c93be",
+      "filename": "com.luca.orbita-1.0.0-b43-android-all.apk",
+      "sha256": "3fe8591b08d6dd34df9aaf549928bc40ebde92299951d7a845a6cb4e33a38ffe",
       "signature": null,
-      "size": 102105406
+      "size": 102105458
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "Posizione dal vivo, guida che riprende e avvisi col bordo luminoso\n\n- posizione ogni secondo, schermo acceso in guida e app attiva in background\n- se i servizi Google non danno la posizione si usa il GPS del telefono\n- percorso e guida ripresi riaprendo l'app\n- la strada si sposta tenendo premuto 2 secondi e va su quella visibile\n- i punti spostati si salvano come tappe del percorso\n- avvisi per autovelox, tutor e ZTL con bordo, suono e vibrazione\n- pagina impostazioni e registro da condividere (massimo 30 MB)\n\nNuova pubblicazione: la build 1.0.0+41 si era interrotta. Qui cambia solo AGENTS.md.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LvouZgiTW3GoKBxz9Ho4Qz",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b42",
-  "pub_date": "2026-12-24T21:29:04Z",
+  "notes": "Pianificatore: «Indicazioni» con caricamento e percorso sulla mappa\n\n- il pulsante mostra che sta calcolando e non si può premere due volte\n- finito il calcolo si vede il percorso inquadrato sulla mappa\n- se manca la posizione o il calcolo fallisce lo dice e le tappe restano\n- niente più schermata nera tornando indietro durante il calcolo\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LvouZgiTW3GoKBxz9Ho4Qz",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b43",
+  "pub_date": "2026-12-24T22:21:48Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "orbita-v1.0.0-b42",
-  "version": "1.0.0+42",
-  "version_code": 42
+  "tag": "orbita-v1.0.0-b43",
+  "version": "1.0.0+43",
+  "version_code": 43
 }
