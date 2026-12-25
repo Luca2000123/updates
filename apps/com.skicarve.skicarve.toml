@@ -1,0 +1,11 @@
+id = "com.skicarve.skicarve"
+title = "SkiCarve"
+description = "Diario, mappa e navigatore per lo sci."
+icon = "https://luca2000123.github.io/updates/icons/com.skicarve.skicarve.png"
+source_repo = "Luca2000123/skicarve"
+release_repo = "Luca2000123/updates"
+tag_prefix = "skicarve"
+
+[targets.android-all]
+ext = "apk"
+install = "apk"
