@@ -2,20 +2,20 @@
   "app_id": "com.luca.orbita",
   "assets": {
     "android-all": {
-      "filename": "com.luca.orbita-1.0.0-b44-android-all.apk",
-      "sha256": "3270ee7d7e96ececd2c993017891e4f1f4a4463de52a0462f6869e7b05e7e0fd",
+      "filename": "com.luca.orbita-1.0.0-b45-android-all.apk",
+      "sha256": "cfbfb6b8cc78cdd14bd7cdcf832368bcae2d72767a7917c513a085ba4c118a9e",
       "signature": null,
       "size": 102107436
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "Vista satellitare, traffico e segnalazioni solo sul tuo percorso\n\n- «Tipo di mappa» ha la voce Satellite, anche in guida\n- il colore del traffico non copre piu' tutte le strade: in guida si vede\n  solo sul percorso\n- lavori, incidenti e chiusure solo in guida, sul percorso e nel proprio\n  senso di marcia\n- in CI un controllo informativo delle risposte di TomTom\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01LvouZgiTW3GoKBxz9Ho4Qz",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b44",
-  "pub_date": "2026-12-25T10:17:06Z",
+  "notes": "Documentazione: diario spostato in docs/STORICO.md, AGENTS.md ridotto a stato, regole e insidie\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b45",
+  "pub_date": "2026-12-25T15:43:44Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "orbita-v1.0.0-b44",
-  "version": "1.0.0+44",
-  "version_code": 44
+  "tag": "orbita-v1.0.0-b45",
+  "version": "1.0.0+45",
+  "version_code": 45
 }
