@@ -2,20 +2,20 @@
   "app_id": "com.skicarve.skicarve",
   "assets": {
     "android-all": {
-      "filename": "com.skicarve.skicarve-0.1.0-b2-android-all.apk",
-      "sha256": "5e6bf9f9528456656c42ff3c6323937ec7f6f1b1fa1751361c2e6f1ef092251b",
+      "filename": "com.skicarve.skicarve-0.1.0-b3-android-all.apk",
+      "sha256": "bd7d1bca1f51ea3a6da39017bcbff13f6944feb897c13ad25931eebb879eea9f",
       "signature": null,
-      "size": 138867597
+      "size": 138900465
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "feat: l'app Android si aggiorna da sola",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/skicarve-v0.1.0-b2",
-  "pub_date": "2026-12-25T21:05:55Z",
+  "notes": "feat: pendenza delle discese, fuoripista e salite con le pelli nel Diario",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/skicarve-v0.1.0-b3",
+  "pub_date": "2026-12-25T22:59:48Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "skicarve-v0.1.0-b2",
-  "version": "0.1.0+2",
-  "version_code": 2
+  "tag": "skicarve-v0.1.0-b3",
+  "version": "0.1.0+3",
+  "version_code": 3
 }
