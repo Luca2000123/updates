@@ -2,20 +2,20 @@
   "app_id": "com.skicarve.skicarve",
   "assets": {
     "android-all": {
-      "filename": "com.skicarve.skicarve-0.1.0-b5-android-all.apk",
-      "sha256": "38860519d51e344933a1c806300bc0c43220dd95dc62322a9b9ca3299da5111a",
+      "filename": "com.skicarve.skicarve-0.1.0-b6-android-all.apk",
+      "sha256": "52a837a0c5333849d358001bd1e3a514b73a233fc403ab27c375d53f9e6a5ac1",
       "signature": null,
-      "size": 139536169
+      "size": 139601741
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "feat: piste e impianti si aggiornano ogni giorno da soli",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/skicarve-v0.1.0-b5",
-  "pub_date": "2026-12-26T00:37:58Z",
+  "notes": "fix: la mappa segue la posizione e in pausa si può terminare",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/skicarve-v0.1.0-b6",
+  "pub_date": "2026-12-26T17:07:04Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "skicarve-v0.1.0-b5",
-  "version": "0.1.0+5",
-  "version_code": 5
+  "tag": "skicarve-v0.1.0-b6",
+  "version": "0.1.0+6",
+  "version_code": 6
 }
