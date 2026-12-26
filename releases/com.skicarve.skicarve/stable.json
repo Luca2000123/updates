@@ -2,20 +2,20 @@
   "app_id": "com.skicarve.skicarve",
   "assets": {
     "android-all": {
-      "filename": "com.skicarve.skicarve-0.1.0-b6-android-all.apk",
-      "sha256": "52a837a0c5333849d358001bd1e3a514b73a233fc403ab27c375d53f9e6a5ac1",
+      "filename": "com.skicarve.skicarve-0.1.0-b7-android-all.apk",
+      "sha256": "3e6f9133716bd7a47efa0c3f62f99dc94f14133bb589b35b97e6eadedfc07e3c",
       "signature": null,
       "size": 139601741
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "fix: la mappa segue la posizione e in pausa si può terminare",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/skicarve-v0.1.0-b6",
-  "pub_date": "2026-12-26T17:07:04Z",
+  "notes": "da buildare su github",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/skicarve-v0.1.0-b7",
+  "pub_date": "2026-12-26T18:14:23Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "skicarve-v0.1.0-b6",
-  "version": "0.1.0+6",
-  "version_code": 6
+  "tag": "skicarve-v0.1.0-b7",
+  "version": "0.1.0+7",
+  "version_code": 7
 }
