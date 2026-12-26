@@ -2,20 +2,20 @@
   "app_id": "com.skicarve.skicarve",
   "assets": {
     "android-all": {
-      "filename": "com.skicarve.skicarve-0.1.0-b4-android-all.apk",
-      "sha256": "88a6eb2af81b973868d9bb77e0de4ce6393ca798bfb57389b0f5d6b96e5bd663",
+      "filename": "com.skicarve.skicarve-0.1.0-b5-android-all.apk",
+      "sha256": "38860519d51e344933a1c806300bc0c43220dd95dc62322a9b9ca3299da5111a",
       "signature": null,
-      "size": 139536269
+      "size": 139536169
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "feat: pendenze sulla mappa, piste e impianti aperti nelle Dolomiti, tasca del telefono per il Coach",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/skicarve-v0.1.0-b4",
-  "pub_date": "2026-12-26T00:13:22Z",
+  "notes": "feat: piste e impianti si aggiornano ogni giorno da soli",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/skicarve-v0.1.0-b5",
+  "pub_date": "2026-12-26T00:37:58Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "skicarve-v0.1.0-b4",
-  "version": "0.1.0+4",
-  "version_code": 4
+  "tag": "skicarve-v0.1.0-b5",
+  "version": "0.1.0+5",
+  "version_code": 5
 }
