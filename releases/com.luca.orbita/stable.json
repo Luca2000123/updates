@@ -2,20 +2,20 @@
   "app_id": "com.luca.orbita",
   "assets": {
     "android-all": {
-      "filename": "com.luca.orbita-1.0.0-b45-android-all.apk",
-      "sha256": "cfbfb6b8cc78cdd14bd7cdcf832368bcae2d72767a7917c513a085ba4c118a9e",
+      "filename": "com.luca.orbita-1.0.0-b47-android-all.apk",
+      "sha256": "69731f222e9b904b006711717cc75d7ef8b9544e056fa7e9a748af548a174365",
       "signature": null,
-      "size": 102107436
+      "size": 102337276
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "Documentazione: diario spostato in docs/STORICO.md, AGENTS.md ridotto a stato, regole e insidie\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b45",
-  "pub_date": "2026-12-25T15:43:44Z",
+  "notes": "merge e bug fix",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b47",
+  "pub_date": "2026-12-26T17:30:49Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "orbita-v1.0.0-b45",
-  "version": "1.0.0+45",
-  "version_code": 45
+  "tag": "orbita-v1.0.0-b47",
+  "version": "1.0.0+47",
+  "version_code": 47
 }
