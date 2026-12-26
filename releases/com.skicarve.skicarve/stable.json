@@ -2,20 +2,20 @@
   "app_id": "com.skicarve.skicarve",
   "assets": {
     "android-all": {
-      "filename": "com.skicarve.skicarve-0.1.0-b3-android-all.apk",
-      "sha256": "bd7d1bca1f51ea3a6da39017bcbff13f6944feb897c13ad25931eebb879eea9f",
+      "filename": "com.skicarve.skicarve-0.1.0-b4-android-all.apk",
+      "sha256": "88a6eb2af81b973868d9bb77e0de4ce6393ca798bfb57389b0f5d6b96e5bd663",
       "signature": null,
-      "size": 138900465
+      "size": 139536269
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "feat: pendenza delle discese, fuoripista e salite con le pelli nel Diario",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/skicarve-v0.1.0-b3",
-  "pub_date": "2026-12-25T22:59:48Z",
+  "notes": "feat: pendenze sulla mappa, piste e impianti aperti nelle Dolomiti, tasca del telefono per il Coach",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/skicarve-v0.1.0-b4",
+  "pub_date": "2026-12-26T00:13:22Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "skicarve-v0.1.0-b3",
-  "version": "0.1.0+3",
-  "version_code": 3
+  "tag": "skicarve-v0.1.0-b4",
+  "version": "0.1.0+4",
+  "version_code": 4
 }
