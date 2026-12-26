@@ -2,20 +2,20 @@
   "app_id": "com.luca.orbita",
   "assets": {
     "android-all": {
-      "filename": "com.luca.orbita-1.0.0-b47-android-all.apk",
-      "sha256": "69731f222e9b904b006711717cc75d7ef8b9544e056fa7e9a748af548a174365",
+      "filename": "com.luca.orbita-1.0.0-b48-android-all.apk",
+      "sha256": "caa9f98d4060afca0a6c97eb3abbd9d8a1ae37adf4d554932cc209b6b2313fca",
       "signature": null,
       "size": 102337276
     }
   },
   "channel": "stable",
   "min_supported_code": null,
-  "notes": "merge e bug fix",
-  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b47",
-  "pub_date": "2026-12-26T17:30:49Z",
+  "notes": "...",
+  "notes_url": "https://github.com/Luca2000123/updates/releases/tag/orbita-v1.0.0-b48",
+  "pub_date": "2026-12-26T18:30:28Z",
   "repo": "Luca2000123/updates",
   "schema": 1,
-  "tag": "orbita-v1.0.0-b47",
-  "version": "1.0.0+47",
-  "version_code": 47
+  "tag": "orbita-v1.0.0-b48",
+  "version": "1.0.0+48",
+  "version_code": 48
 }
